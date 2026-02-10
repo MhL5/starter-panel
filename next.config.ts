@@ -16,6 +16,7 @@ const nextConfig: NextConfig = {
 };
 
 const withNextIntl = createNextIntlPlugin({
+  requestConfig: "./src/features/i18n/request.ts",
   experimental: {
     createMessagesDeclaration: `./messages/en.json`,
   },

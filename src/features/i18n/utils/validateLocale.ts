@@ -1,7 +1,8 @@
-import { routing } from "@/i18n/routing";
-import { hasLocale, type Locale } from "next-intl";
+import { type Locale, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+
+import { routing } from "../routing";
 
 /**
  * validate and set the locale for the request

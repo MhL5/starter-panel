@@ -4,8 +4,8 @@ import {
   SidebarProvider,
   SidebarTrigger,
 } from "@/components/ui/sidebar";
-import LocaleSwitcher from "@/i18n/components/LocaleSwitcher";
-import { validateAndSetLocale } from "@/i18n/utils/validateLocale";
+import LocaleSwitcher from "@/features/i18n/components/LocaleSwitcher";
+import { validateAndSetLocale } from "@/features/i18n/utils/validateLocale";
 
 import { AdminSidebar } from "./_components/AdminSidebar/AdminSidebar";
 
@@ -19,8 +19,9 @@ export default async function Layout({
   return (
     <SidebarProvider>
       <AdminSidebar />
-      <SidebarInset>
-        <header className="flex h-16 shrink-0 items-center gap-2">
+
+      <SidebarInset className="overflow-clip">
+        <header className="sticky top-0 z-10 flex h-16 shrink-0 items-center gap-2 bg-background/50 backdrop-blur-2xl">
           <div className="flex items-center gap-2 px-4">
             <SidebarTrigger className="-ml-1" />
             <ThemeToggle />

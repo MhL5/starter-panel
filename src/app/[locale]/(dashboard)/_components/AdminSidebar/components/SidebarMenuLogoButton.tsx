@@ -8,7 +8,7 @@ export default function SidebarMenuLogoButton() {
   return (
     <SidebarMenuButton size="lg" asChild>
       <Link unStyled href="/#body">
-        <Sparkle className="size-4" />
+        <Sparkle className="size-4" /> {"App Name"}
       </Link>
     </SidebarMenuButton>
   );

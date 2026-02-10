@@ -42,8 +42,7 @@ const eslintConfig = defineConfig([
             "useRouter",
             "usePathname",
           ],
-          message:
-            "Please import from `@/i18n/navigation` instead.",
+          message: "Please import from `@/features/i18n/navigation` instead.",
         },
       ],
       "@typescript-eslint/naming-convention": [

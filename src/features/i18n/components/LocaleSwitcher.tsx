@@ -7,14 +7,15 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useHoverWithTimeout } from "@/hooks/useHoverWithTimeout";
-import LocaleFlag from "@/i18n/components/LocaleFlag/LocaleFlag";
-import { usePathname, useRouter } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
-import { getLocaleName } from "@/i18n/utils/getLocaleName";
 import { cn } from "@/lib/utils";
 import { type Locale, useLocale } from "next-intl";
 import { useParams } from "next/navigation";
 import { type ComponentProps, useState, useTransition } from "react";
+
+import LocaleFlag from "../components/LocaleFlag/LocaleFlag";
+import { usePathname, useRouter } from "../navigation";
+import { routing } from "../routing";
+import { getLocaleName } from "../utils/getLocaleName";
 
 export default function LocaleSwitcher({
   className,
@@ -45,7 +46,7 @@ export default function LocaleSwitcher({
         // are used in combination with a given `pathname`. Since the two will
         // always match for the current route, we can skip runtime checks.
         { pathname, params: restParams },
-        { locale: nextLocale }
+        { locale: nextLocale },
       );
     });
   }

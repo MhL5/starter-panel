@@ -6,6 +6,7 @@ import {
   SidebarMenu,
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
+import { getDirection } from "@/features/i18n/utils/getDirection";
 import { getLocale } from "next-intl/server";
 import type { ComponentProps } from "react";
 
@@ -18,10 +19,13 @@ export async function AdminSidebar({
   ...props
 }: ComponentProps<typeof Sidebar>) {
   const locale = await getLocale();
+  const direction = getDirection(locale);
+
   return (
     <Sidebar
       variant="inset"
-      side={locale === "ar" ? "right" : "left"}
+      dir={direction}
+      side={direction === "rtl" ? "right" : "left"}
       {...props}
     >
       <SidebarHeader>
