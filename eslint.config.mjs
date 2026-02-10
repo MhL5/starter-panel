@@ -43,12 +43,7 @@ const eslintConfig = defineConfig([
             "usePathname",
           ],
           message:
-            "Please import from `@/components/tiptap-editor/utils/renderToHTMLString` instead.",
-        },
-        {
-          name: "@tiptap/static-renderer/pm/html-string",
-          importNames: ["renderToHTMLString"],
-          message: "Please import from `@/components/tiptap` instead.",
+            "Please import from `@/i18n/navigation` instead.",
         },
       ],
       "@typescript-eslint/naming-convention": [

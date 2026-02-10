@@ -57,18 +57,6 @@
   --animate-loadingFadeIn:
     loadingFadeIn 500ms 600ms forwards, scaleUpAndDown 1.1s ease infinite;
 
-  /* AnnualPlanner Custom Animations */
-  --animate-float: float 6s ease-in-out infinite;
-  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-  --animate-gradient: gradient 8s ease infinite;
-  --animate-priority-pulse: priority-pulse 2s ease-in-out infinite;
-  --animate-strikethrough: strikethrough 0.3s ease forwards;
-  --animate-glow: glow 2s ease-in-out infinite;
-  --animate-gentle-pulse: gentle-pulse 3s ease-in-out infinite;
-  --animate-progress-fill: progress-fill 1.5s cubic-bezier(0.65, 0, 0.35, 1)
-    forwards;
-  --animate-fade-slide-in: fadeSlideIn 0.4s ease-out;
-
   @keyframes scaleUpAndDown {
     0% {
       transform: scale(1);
@@ -108,81 +96,6 @@
     }
     to {
       opacity: 1;
-    }
-  }
-  @keyframes float {
-    0%,
-    100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-10px);
-    }
-  }
-  @keyframes gradient {
-    0%,
-    100% {
-      background-position: 0% 50%;
-    }
-    50% {
-      background-position: 100% 50%;
-    }
-  }
-  @keyframes priority-pulse {
-    0%,
-    100% {
-      box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.5);
-      transform: scale(1);
-    }
-    50% {
-      box-shadow: 0 0 0 8px rgba(239, 68, 68, 0);
-      transform: scale(1.05);
-    }
-  }
-  @keyframes strikethrough {
-    from {
-      width: 0;
-    }
-    to {
-      width: 100%;
-    }
-  }
-  @keyframes glow {
-    0%,
-    100% {
-      box-shadow: 0 0 20px rgba(251, 146, 60, 0.3);
-    }
-    50% {
-      box-shadow: 0 0 30px rgba(251, 146, 60, 0.5);
-    }
-  }
-  @keyframes gentle-pulse {
-    0%,
-    100% {
-      opacity: 1;
-      transform: scale(1);
-    }
-    50% {
-      opacity: 0.85;
-      transform: scale(0.98);
-    }
-  }
-  @keyframes progress-fill {
-    from {
-      transform: translateX(-100%);
-    }
-    to {
-      transform: translateX(0);
-    }
-  }
-  @keyframes fadeSlideIn {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
     }
   }
 }

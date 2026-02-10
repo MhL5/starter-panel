@@ -1,10 +1,8 @@
 import { routing } from "@/i18n/routing";
-import { auth } from "@/lib/auth";
 import createMiddleware from "next-intl/middleware";
 
-const intlMiddleware = createMiddleware(routing);
+export default createMiddleware(routing);
 
-export default auth((req) => intlMiddleware(req));
 
 export const config = {
   // Match all pathnames except for

@@ -11,7 +11,6 @@ const nextConfig: NextConfig = {
     typedEnv: true,
   },
   images: {
-    remotePatterns: [new URL("https://s3.nl-ams.scw.cloud/**")],
     minimumCacheTTL: 8035200, // 3 months
   },
 };

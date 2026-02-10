@@ -3,6 +3,7 @@
   "style": "radix-vega",
   "rsc": true,
   "tsx": true,
+  "rtl": true,
   "tailwind": {
     "config": "",
     "css": "src/app/globals.css",
