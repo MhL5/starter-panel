@@ -49,7 +49,6 @@
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
 
-  /* Existing animations */
   --animate-scaleUpAndDown: scaleUpAndDown 1.1s ease infinite;
   --animate-pingMd: pingMd 1.1s cubic-bezier(0, 0, 0.2, 1) infinite;
   --animate-pingSm: pingSm 1.1s cubic-bezier(0, 0, 0.2, 1) infinite;
@@ -171,7 +170,7 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply scroll-smooth border-border outline-ring/50;
   }
   body {
     @apply bg-background text-foreground;

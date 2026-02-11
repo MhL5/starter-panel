@@ -78,11 +78,9 @@ export default function NavUser({ user }: NavUserProps) {
 
 function NavUserAvatar({ user }: NavUserProps) {
   return (
-    <Avatar className="h-8 w-8 rounded-lg border">
+    <Avatar className="h-8 w-8 border">
       <AvatarImage src={user.avatar} alt={user.name} />
-      <AvatarFallback className="rounded-lg">
-        {user.name.charAt(0)}
-      </AvatarFallback>
+      <AvatarFallback>{user.name.charAt(0)}</AvatarFallback>
     </Avatar>
   );
 }

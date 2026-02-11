@@ -50,6 +50,7 @@ export default async function Layout({
       dir={isArabic ? "rtl" : "ltr"}
       lang={validatedLocale}
       className={htmlFontVariable}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <body className={`${bodyFontVariable} min-w-87.5 antialiased`}>

@@ -4,12 +4,14 @@ import { Button } from "@/components/ui/button";
 import { CONTACT_SUPPORT_LINK } from "@/constants";
 import { cn } from "@/lib/utils";
 import { isDev } from "@/utils/checks";
-import { ArrowLeft, BotIcon, Circle, Home, RotateCcw } from "lucide-react";
+import { ArrowLeft, Circle, Home, RotateCcw } from "lucide-react";
 import type { Route } from "next";
 // Root level fallback pages use next/link directly as they may render outside the locale context
 // eslint-disable-next-line no-restricted-imports
 import Link from "next/link";
 import type { ComponentProps } from "react";
+
+import Logo from "./Logo";
 
 type Messages = {
   title: string;
@@ -143,8 +145,9 @@ function LoadingPage({
       <div className="isolate grid grid-cols-1 grid-rows-1 place-items-center">
         <Circle className="z-10 col-start-1 row-start-1 size-22 animate-circleSvgGrow bg-transparent stroke-1 text-primary [--circumference:572px]" />
 
+        {/* Logo here */}
         <div className="z-10 col-start-1 row-start-1 grid size-19 animate-loadingFadeIn place-items-center rounded-full bg-primary p-1 opacity-0 starting:opacity-0">
-          <BotIcon className="size-12" />
+          <Logo className="size-12" />
         </div>
 
         <div className="col-start-1 col-end-1 row-start-1 row-end-1 h-20 w-20 animate-pingMd rounded-full bg-primary/80 delay-1000 starting:opacity-0" />
