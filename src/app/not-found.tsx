@@ -1,24 +1,27 @@
-import { NotFoundPage } from "@/components/FallbackPages";
+import { FallbackPage } from "@/components/FallbackPages";
 import { ThemeProvider } from "@/providers/ThemeProvider";
 import { getTranslations } from "next-intl/server";
 
 export default async function NotFound() {
   const t = await getTranslations({
     locale: "en",
-    namespace: "app./.not-found",
+    namespace: "components.FallbackPages",
   });
 
   return (
     <html lang="en" suppressHydrationWarning>
       <body>
         <ThemeProvider>
-          <NotFoundPage
-            contactSupport={t("contactSupport")}
-            description={t("description")}
-            homeButtonLabel={t("homeButtonLabel")}
-            needHelp={t("needHelp")}
-            title={t("title")}
-            goBackButtonLabel={t("goBackButtonLabel")}
+          <FallbackPage
+            variant="not-found"
+            messages={{
+              contactSupport: t("contactSupport"),
+              goBack: t("goBack"),
+              home: t("home"),
+              needHelp: t("needHelp"),
+              description: t("notFound.description"),
+              title: t("notFound.title"),
+            }}
           />
         </ThemeProvider>
       </body>

@@ -10,6 +10,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Link } from "@/components/ui/link";
 import { APP_NAME } from "@/constants";
+import LocaleSwitcher from "@/features/i18n/components/LocaleSwitcher";
 import { cn } from "@/lib/utils";
 import { getTranslations } from "next-intl/server";
 import type { ComponentProps } from "react";
@@ -75,6 +76,7 @@ export async function LoginForm({
             </Button>
           </Field>
         </FieldGroup>
+        <LocaleSwitcher className="mx-auto mt-3 w-full justify-center" />
       </form>
       <FieldDescription className="px-6 text-center">
         {t.rich("footer", {

@@ -5,25 +5,6 @@
         "title": "Panel Starter",
         "description": "Panel-Startervorlage"
       },
-      "loading": {
-        "ariaLabel": "Laden..."
-      },
-      "not-found": {
-        "title": "Hier gibt es nichts zu sehen",
-        "description": "Die angeforderte Seite existiert nicht. Möglicherweise haben Sie die Adresse falsch eingegeben oder die Seite wurde verschoben. Bei Fragen wenden Sie sich an den Support.",
-        "homeButtonLabel": "Startseite",
-        "contactSupport": "Support kontaktieren",
-        "goBackButtonLabel": "Zurück",
-        "needHelp": "Brauchen Sie Hilfe"
-      },
-      "error": {
-        "title": "Etwas ist schiefgelaufen...",
-        "description": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut oder kontaktieren Sie den Support, wenn das Problem weiterhin besteht.",
-        "homeButtonLabel": "Startseite",
-        "contactSupport": "Support kontaktieren",
-        "needHelp": "Brauchen Sie Hilfe",
-        "tryAgainButtonLabel": "Erneut versuchen"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Abmelden"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "Anmelden",
           "or": "Oder",
-          "loginWithGoogle": "Mit Google anmelden",
-          "loginWithEmail": "Mit E-Mail anmelden",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "E-Mail",
           "footer": "Mit dem Klick auf Weiter akzeptieren Sie unsere <terms>Nutzungsbedingungen</terms> und die <privacy>Datenschutzrichtlinie</privacy>."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Startseite",
+      "goBack": "Zurück",
+      "needHelp": "Brauchen Sie Hilfe?",
+      "contactSupport": "Support kontaktieren",
+      "actionsNavAriaLabel": "Aktionen",
+      "notFound": {
+        "title": "Hier gibt es nichts zu sehen",
+        "description": "Die angeforderte Seite existiert nicht. Möglicherweise haben Sie die Adresse falsch eingegeben oder die Seite wurde verschoben."
+      },
+      "forbidden": {
+        "title": "Zugriff verweigert",
+        "description": "Sie haben keine Berechtigung, auf diese Ressource zuzugreifen. Kontaktieren Sie einen Administrator, wenn Sie glauben, dass dies ein Fehler ist."
+      },
+      "unauthorized": {
+        "title": "Authentifizierung erforderlich",
+        "description": "Sie müssen sich anmelden, um auf diese Seite zuzugreifen.",
+        "signIn": "Anmelden"
+      },
+      "error": {
+        "title": "Ein Fehler ist aufgetreten",
+        "description": "Bitte versuchen Sie es erneut oder kontaktieren Sie den Support, wenn das Problem weiterhin besteht.",
+        "tryAgain": "Erneut versuchen"
+      },
+      "loading": {
+        "ariaLabel": "Laden..."
+      }
+    },
     "dialog": {
       "close": "Schließen"
     },

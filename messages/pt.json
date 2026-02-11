@@ -5,25 +5,6 @@
         "title": "Panel Starter",
         "description": "Modelo de painel de arranque"
       },
-      "loading": {
-        "ariaLabel": "A carregar..."
-      },
-      "not-found": {
-        "title": "Nada aqui",
-        "description": "A página que está a tentar abrir não existe. Pode ter escrito mal o endereço ou a página foi movida. Se achar que é um erro, contacte o suporte.",
-        "homeButtonLabel": "Início",
-        "contactSupport": "Contactar suporte",
-        "goBackButtonLabel": "Voltar",
-        "needHelp": "Precisa de ajuda"
-      },
-      "error": {
-        "title": "Algo correu mal...",
-        "description": "Ocorreu um erro inesperado. Tente novamente ou contacte o suporte se o problema persistir.",
-        "homeButtonLabel": "Início",
-        "contactSupport": "Contactar suporte",
-        "needHelp": "Precisa de ajuda",
-        "tryAgainButtonLabel": "Tentar novamente"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Terminar sessão"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "Entrar",
           "or": "Ou",
-          "loginWithGoogle": "Entrar com Google",
-          "loginWithEmail": "Entrar com e-mail",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "E-mail",
           "footer": "Ao continuar, concorda com os nossos <terms>Termos de Serviço</terms> e <privacy>Política de Privacidade</privacy>."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Início",
+      "goBack": "Voltar",
+      "needHelp": "Precisa de ajuda?",
+      "contactSupport": "Contactar suporte",
+      "actionsNavAriaLabel": "ações",
+      "notFound": {
+        "title": "Nada aqui",
+        "description": "A página que está a tentar abrir não existe. Pode ter escrito mal o endereço ou a página foi movida."
+      },
+      "forbidden": {
+        "title": "Acesso negado",
+        "description": "Não tem permissão para aceder a este recurso. Contacte um administrador se achar que isto é um erro."
+      },
+      "unauthorized": {
+        "title": "Autenticação necessária",
+        "description": "Precisa de iniciar sessão para aceder a esta página.",
+        "signIn": "Iniciar sessão"
+      },
+      "error": {
+        "title": "Ocorreu um erro",
+        "description": "Tente novamente ou contacte o suporte se o problema persistir.",
+        "tryAgain": "Tentar novamente"
+      },
+      "loading": {
+        "ariaLabel": "A carregar..."
+      }
+    },
     "dialog": {
       "close": "Fechar"
     },

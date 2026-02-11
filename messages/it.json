@@ -5,25 +5,6 @@
         "title": "Panel Starter",
         "description": "Modello panel di avvio"
       },
-      "loading": {
-        "ariaLabel": "Caricamento..."
-      },
-      "not-found": {
-        "title": "Niente da vedere qui",
-        "description": "La pagina che stai cercando di aprire non esiste. Potresti aver digitato male l'indirizzo o la pagina è stata spostata. Se pensi sia un errore, contatta l'assistenza.",
-        "homeButtonLabel": "Home",
-        "contactSupport": "Contatta l'assistenza",
-        "goBackButtonLabel": "Indietro",
-        "needHelp": "Serve aiuto"
-      },
-      "error": {
-        "title": "Qualcosa è andato storto...",
-        "description": "Si è verificato un errore imprevisto. Riprova o contatta l'assistenza se il problema persiste.",
-        "homeButtonLabel": "Home",
-        "contactSupport": "Contatta l'assistenza",
-        "needHelp": "Serve aiuto",
-        "tryAgainButtonLabel": "Riprova"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Esci"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "Accedi",
           "or": "Oppure",
-          "loginWithGoogle": "Accedi con Google",
-          "loginWithEmail": "Accedi con email",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "Email",
           "footer": "Continuando accetti i nostri <terms>Termini di servizio</terms> e la <privacy>Informativa sulla privacy</privacy>."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Home",
+      "goBack": "Indietro",
+      "needHelp": "Serve aiuto?",
+      "contactSupport": "Contatta l'assistenza",
+      "actionsNavAriaLabel": "azioni",
+      "notFound": {
+        "title": "Niente da vedere qui",
+        "description": "La pagina che stai cercando di aprire non esiste. Potresti aver digitato male l'indirizzo o la pagina è stata spostata."
+      },
+      "forbidden": {
+        "title": "Accesso negato",
+        "description": "Non hai il permesso di accedere a questa risorsa. Contatta un amministratore se pensi sia un errore."
+      },
+      "unauthorized": {
+        "title": "Autenticazione richiesta",
+        "description": "Devi accedere per accedere a questa pagina.",
+        "signIn": "Accedi"
+      },
+      "error": {
+        "title": "Si è verificato un errore",
+        "description": "Riprova o contatta l'assistenza se il problema persiste.",
+        "tryAgain": "Riprova"
+      },
+      "loading": {
+        "ariaLabel": "Caricamento..."
+      }
+    },
     "dialog": {
       "close": "Chiudi"
     },

@@ -5,25 +5,6 @@
         "title": "لوحة البداية",
         "description": "قالب لوحة البداية"
       },
-      "loading": {
-        "ariaLabel": "جاري التحميل..."
-      },
-      "not-found": {
-        "title": "لا شيء هنا",
-        "description": "الصفحة التي تحاول فتحها غير موجودة. ربما أخطأت في العنوان، أو نُقلت الصفحة إلى عنوان آخر. إذا كنت تعتقد أن هذا خطأ، تواصل مع الدعم.",
-        "homeButtonLabel": "الرئيسية",
-        "contactSupport": "تواصل مع الدعم",
-        "goBackButtonLabel": "رجوع",
-        "needHelp": "تحتاج مساعدة"
-      },
-      "error": {
-        "title": "حدث خطأ ما...",
-        "description": "واجهنا خطأ غير متوقع. يرجى المحاولة مرة أخرى أو التواصل مع الدعم إذا استمرت المشكلة.",
-        "homeButtonLabel": "الرئيسية",
-        "contactSupport": "تواصل مع الدعم",
-        "needHelp": "تحتاج مساعدة",
-        "tryAgainButtonLabel": "حاول مرة أخرى"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "تسجيل الخروج"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "تسجيل الدخول",
           "or": "أو",
-          "loginWithGoogle": "تسجيل الدخول عبر Google",
-          "loginWithEmail": "تسجيل الدخول بالبريد الإلكتروني",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "البريد",
           "footer": "بالنقر على متابعة، فإنك توافق على <terms>شروط الخدمة</terms> و<privacy>سياسة الخصوصية</privacy>."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "الرئيسية",
+      "goBack": "رجوع",
+      "needHelp": "تحتاج مساعدة",
+      "contactSupport": "تواصل مع الدعم",
+      "actionsNavAriaLabel": "الإجراءات",
+      "notFound": {
+        "title": "لا شيء هنا",
+        "description": "الصفحة التي تحاول فتحها غير موجودة. ربما أخطأت في العنوان، أو نُقلت الصفحة إلى عنوان آخر."
+      },
+      "forbidden": {
+        "title": "الوصول مرفوض",
+        "description": "ليس لديك إذن للوصول إلى هذا المورد. تواصل مع المسؤول إذا كنت تعتقد أن هذا خطأ."
+      },
+      "unauthorized": {
+        "title": "المصادقة مطلوبة",
+        "description": "تحتاج إلى تسجيل الدخول للوصول إلى هذه الصفحة.",
+        "signIn": "تسجيل الدخول"
+      },
+      "error": {
+        "title": "حدث خطأ",
+        "description": "يرجى المحاولة مرة أخرى أو التواصل مع الدعم إذا استمرت المشكلة.",
+        "tryAgain": "حاول مرة أخرى"
+      },
+      "loading": {
+        "ariaLabel": "جاري التحميل..."
+      }
+    },
     "dialog": {
       "close": "إغلاق"
     },

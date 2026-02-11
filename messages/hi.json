@@ -5,25 +5,6 @@
         "title": "पैनल स्टार्टर",
         "description": "पैनल स्टार्टर टेम्पलेट"
       },
-      "loading": {
-        "ariaLabel": "लोड हो रहा है..."
-      },
-      "not-found": {
-        "title": "यहाँ कुछ नहीं है",
-        "description": "जिस पेज को आप खोलने की कोशिश कर रहे हैं वह मौजूद नहीं है। हो सकता है आपने पता गलत लिखा हो, या पेज दूसरे URL पर ले जाया गया हो। अगर लगे कि यह गलती है तो सहायता से संपर्क करें।",
-        "homeButtonLabel": "होम",
-        "contactSupport": "सहायता से संपर्क करें",
-        "goBackButtonLabel": "वापस जाएं",
-        "needHelp": "मदद चाहिए"
-      },
-      "error": {
-        "title": "कुछ गलत हो गया...",
-        "description": "एक अप्रत्याशित त्रुटि आई। कृपया पुनः प्रयास करें या समस्या बनी रहे तो सहायता से संपर्क करें।",
-        "homeButtonLabel": "होम",
-        "contactSupport": "सहायता से संपर्क करें",
-        "needHelp": "मदद चाहिए",
-        "tryAgainButtonLabel": "पुनः प्रयास करें"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "लॉग आउट"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "लॉग इन",
           "or": "या",
-          "loginWithGoogle": "Google से लॉग इन करें",
-          "loginWithEmail": "ईमेल से लॉग इन करें",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "ईमेल",
           "footer": "जारी रखने पर आप हमारी <terms>सेवा की शर्तें</terms> और <privacy>गोपनीयता नीति</privacy> से सहमत होते हैं।"
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "होम",
+      "goBack": "वापस जाएं",
+      "needHelp": "मदद चाहिए?",
+      "contactSupport": "सहायता से संपर्क करें",
+      "actionsNavAriaLabel": "कार्रवाई",
+      "notFound": {
+        "title": "यहाँ कुछ नहीं है",
+        "description": "जिस पेज को आप खोलने की कोशिश कर रहे हैं वह मौजूद नहीं है। हो सकता है आपने पता गलत लिखा हो, या पेज दूसरे URL पर ले जाया गया हो।"
+      },
+      "forbidden": {
+        "title": "पहुंच अस्वीकृत",
+        "description": "आपके पास इस संसाधन तक पहुंच की अनुमति नहीं है। अगर लगे कि यह गलती है तो व्यवस्थापक से संपर्क करें।"
+      },
+      "unauthorized": {
+        "title": "प्रमाणीकरण आवश्यक",
+        "description": "इस पेज तक पहुंचने के लिए आपको साइन इन करना होगा।",
+        "signIn": "साइन इन करें"
+      },
+      "error": {
+        "title": "एक त्रुटि हुई",
+        "description": "कृपया पुनः प्रयास करें या समस्या बनी रहे तो सहायता से संपर्क करें।",
+        "tryAgain": "पुनः प्रयास करें"
+      },
+      "loading": {
+        "ariaLabel": "लोड हो रहा है..."
+      }
+    },
     "dialog": {
       "close": "बंद करें"
     },

@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   transpilePackages: ["next-mdx-remote"],
   reactCompiler: true,
   experimental: {
+    authInterrupts: true,
     turbopackFileSystemCacheForDev: true,
     typedEnv: true,
   },

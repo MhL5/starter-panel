@@ -5,25 +5,6 @@
         "title": "Panel Starter",
         "description": "Templat panel permulaan"
       },
-      "loading": {
-        "ariaLabel": "Memuatkan..."
-      },
-      "not-found": {
-        "title": "Tiada di sini",
-        "description": "Halaman yang anda cuba buka tidak wujud. Anda mungkin tersilap taip alamat, atau halaman telah dipindahkan. Jika anda rasa ini ralat, hubungi sokongan.",
-        "homeButtonLabel": "Laman utama",
-        "contactSupport": "Hubungi sokongan",
-        "goBackButtonLabel": "Kembali",
-        "needHelp": "Perlukan bantuan"
-      },
-      "error": {
-        "title": "Sesuatu tidak kena...",
-        "description": "Kami mengalami ralat yang tidak dijangka. Sila cuba lagi atau hubungi sokongan jika masalah berterusan.",
-        "homeButtonLabel": "Laman utama",
-        "contactSupport": "Hubungi sokongan",
-        "needHelp": "Perlukan bantuan",
-        "tryAgainButtonLabel": "Cuba lagi"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Log keluar"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "Log masuk",
           "or": "Atau",
-          "loginWithGoogle": "Log masuk dengan Google",
-          "loginWithEmail": "Log masuk dengan e-mel",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "E-mel",
           "footer": "Dengan meneruskan, anda bersetuju dengan <terms>Terma Perkhidmatan</terms> dan <privacy>Dasar Privasi</privacy> kami."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Laman utama",
+      "goBack": "Kembali",
+      "needHelp": "Perlukan bantuan?",
+      "contactSupport": "Hubungi sokongan",
+      "actionsNavAriaLabel": "tindakan",
+      "notFound": {
+        "title": "Tiada di sini",
+        "description": "Halaman yang anda cuba buka tidak wujud. Anda mungkin tersilap taip alamat, atau halaman telah dipindahkan."
+      },
+      "forbidden": {
+        "title": "Akses ditolak",
+        "description": "Anda tidak mempunyai kebenaran untuk mengakses sumber ini. Hubungi pentadbir jika anda rasa ini ralat."
+      },
+      "unauthorized": {
+        "title": "Pengesahan diperlukan",
+        "description": "Anda perlu log masuk untuk mengakses halaman ini.",
+        "signIn": "Log masuk"
+      },
+      "error": {
+        "title": "Ralat berlaku",
+        "description": "Sila cuba lagi atau hubungi sokongan jika masalah berterusan.",
+        "tryAgain": "Cuba lagi"
+      },
+      "loading": {
+        "ariaLabel": "Memuatkan..."
+      }
+    },
     "dialog": {
       "close": "Tutup"
     },

@@ -1,10 +1,15 @@
 "use client";
 
-import { LoadingPage } from "@/components/FallbackPages";
+import { FallbackPage } from "@/components/FallbackPages";
 import { useTranslations } from "next-intl";
 
 export default function Loading() {
-  const t = useTranslations("app./.loading");
+  const t = useTranslations("components.FallbackPages.loading");
 
-  return <LoadingPage ariaLabel={t("ariaLabel")} />;
+  return (
+    <FallbackPage
+      variant="loading"
+      messages={{ "aria-label": t("ariaLabel") }}
+    />
+  );
 }

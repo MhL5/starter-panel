@@ -1,19 +1,22 @@
 "use client";
 
-import { NotFoundPage } from "@/components/FallbackPages";
+import { FallbackPage } from "@/components/FallbackPages";
 import { useTranslations } from "next-intl";
 
 export default function NotFound() {
-  const t = useTranslations("app./.not-found");
+  const t = useTranslations("components.FallbackPages");
 
   return (
-    <NotFoundPage
-      contactSupport={t(`contactSupport`)}
-      description={t(`description`)}
-      homeButtonLabel={t(`homeButtonLabel`)}
-      needHelp={t(`needHelp`)}
-      title={t(`title`)}
-      goBackButtonLabel={t(`homeButtonLabel`)}
+    <FallbackPage
+      variant="not-found"
+      messages={{
+        contactSupport: t("contactSupport"),
+        goBack: t("goBack"),
+        home: t("home"),
+        needHelp: t("needHelp"),
+        description: t("notFound.description"),
+        title: t("notFound.title"),
+      }}
     />
   );
 }

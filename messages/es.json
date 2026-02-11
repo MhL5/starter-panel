@@ -5,25 +5,6 @@
         "title": "Panel Starter",
         "description": "Plantilla de panel de inicio"
       },
-      "loading": {
-        "ariaLabel": "Cargando..."
-      },
-      "not-found": {
-        "title": "Nada que ver aquí",
-        "description": "La página que intentas abrir no existe. Puede que hayas escrito mal la dirección o que la página se haya movido a otra URL. Si crees que es un error, contacta con soporte.",
-        "homeButtonLabel": "Inicio",
-        "contactSupport": "Contactar soporte",
-        "goBackButtonLabel": "Volver",
-        "needHelp": "¿Necesitas ayuda?"
-      },
-      "error": {
-        "title": "Algo ha ido mal...",
-        "description": "Hemos encontrado un error inesperado. Por favor, inténtalo de nuevo o contacta con soporte si el problema persiste.",
-        "homeButtonLabel": "Inicio",
-        "contactSupport": "Contactar soporte",
-        "needHelp": "¿Necesitas ayuda?",
-        "tryAgainButtonLabel": "Intentar de nuevo"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Cerrar sesión"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "Iniciar sesión",
           "or": "O",
-          "loginWithGoogle": "Iniciar sesión con Google",
-          "loginWithEmail": "Iniciar sesión con correo",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "Correo",
           "footer": "Al continuar, aceptas nuestros <terms>Términos de Servicio</terms> y la <privacy>Política de Privacidad</privacy>."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Inicio",
+      "goBack": "Volver",
+      "needHelp": "¿Necesitas ayuda?",
+      "contactSupport": "Contactar soporte",
+      "actionsNavAriaLabel": "acciones",
+      "notFound": {
+        "title": "Nada que ver aquí",
+        "description": "La página que intentas abrir no existe. Puede que hayas escrito mal la dirección o que la página se haya movido a otra URL."
+      },
+      "forbidden": {
+        "title": "Acceso denegado",
+        "description": "No tienes permiso para acceder a este recurso. Contacta con un administrador si crees que esto es un error."
+      },
+      "unauthorized": {
+        "title": "Autenticación requerida",
+        "description": "Necesitas iniciar sesión para acceder a esta página.",
+        "signIn": "Iniciar sesión"
+      },
+      "error": {
+        "title": "Ocurrió un error",
+        "description": "Por favor, inténtalo de nuevo o contacta con soporte si el problema persiste.",
+        "tryAgain": "Intentar de nuevo"
+      },
+      "loading": {
+        "ariaLabel": "Cargando..."
+      }
+    },
     "dialog": {
       "close": "Cerrar"
     },

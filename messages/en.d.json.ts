@@ -8,25 +8,6 @@ declare const messages: {
         "title": "Panel Starter",
         "description": "Panel starter template"
       },
-      "loading": {
-        "ariaLabel": "loading..."
-      },
-      "not-found": {
-        "title": "Nothing to see here",
-        "description": "Page you are trying to open does not exist. You may have mistyped the address, or the page has been moved to another URL. If you think this is an error contact support.",
-        "homeButtonLabel": "Home",
-        "contactSupport": "Contact Support",
-        "goBackButtonLabel": "Go back",
-        "needHelp": "Need help"
-      },
-      "error": {
-        "title": "Something bad just happened...",
-        "description": "We encountered an unexpected error. Please try again or contact support if the problem persists.",
-        "homeButtonLabel": "Home",
-        "contactSupport": "Contact Support",
-        "needHelp": "Need help",
-        "tryAgainButtonLabel": "Try Again"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Log out"
@@ -54,14 +35,42 @@ declare const messages: {
           "emailPlaceholder": "m@example.com",
           "loginButton": "Login",
           "or": "Or",
-          "loginWithGoogle": "Login with Google",
-          "loginWithEmail": "Login with Email",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "Email",
           "footer": "By clicking continue, you agree to our <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Home",
+      "goBack": "Go back",
+      "needHelp": "Need help?",
+      "contactSupport": "Contact support",
+      "actionsNavAriaLabel": "actions",
+      "notFound": {
+        "title": "Nothing to see here",
+        "description": "Page you are trying to open does not exist. You may have mistyped the address, or the page has been moved to another URL."
+      },
+      "forbidden": {
+        "title": "Access Denied",
+        "description": "You don't have permission to access this resource. Contact an administrator if you believe this is an error."
+      },
+      "unauthorized": {
+        "title": "Authentication Required",
+        "description": "You need to sign in to access this page.",
+        "signIn": "Sign in"
+      },
+      "error": {
+        "title": "An error occurred",
+        "description": "Please try again or contact support if the problem persists.",
+        "tryAgain": "Try again"
+      },
+      "loading": {
+        "ariaLabel": "Loading..."
+      }
+    },
     "dialog": {
       "close": "Close"
     },

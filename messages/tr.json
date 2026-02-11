@@ -5,25 +5,6 @@
         "title": "Panel Başlangıç",
         "description": "Panel başlangıç şablonu"
       },
-      "loading": {
-        "ariaLabel": "Yükleniyor..."
-      },
-      "not-found": {
-        "title": "Burada bir şey yok",
-        "description": "Açmaya çalıştığınız sayfa mevcut değil. Adresi yanlış yazmış olabilirsiniz veya sayfa taşınmış olabilir. Hata olduğunu düşünüyorsanız destekle iletişime geçin.",
-        "homeButtonLabel": "Ana sayfa",
-        "contactSupport": "Destekle iletişim",
-        "goBackButtonLabel": "Geri",
-        "needHelp": "Yardım gerekli"
-      },
-      "error": {
-        "title": "Bir şeyler yanlış gitti...",
-        "description": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin veya sorun devam ederse destekle iletişime geçin.",
-        "homeButtonLabel": "Ana sayfa",
-        "contactSupport": "Destekle iletişim",
-        "needHelp": "Yardım gerekli",
-        "tryAgainButtonLabel": "Tekrar dene"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "Çıkış yap"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "Giriş yap",
           "or": "veya",
-          "loginWithGoogle": "Google ile giriş yap",
-          "loginWithEmail": "E-posta ile giriş yap",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "E-posta",
           "footer": "Devam ederek <terms>Hizmet Şartları</terms> ve <privacy>Gizlilik Politikası</privacy>mızı kabul etmiş olursunuz."
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "Ana sayfa",
+      "goBack": "Geri",
+      "needHelp": "Yardım gerekli mi?",
+      "contactSupport": "Destekle iletişim",
+      "actionsNavAriaLabel": "işlemler",
+      "notFound": {
+        "title": "Burada bir şey yok",
+        "description": "Açmaya çalıştığınız sayfa mevcut değil. Adresi yanlış yazmış olabilirsiniz veya sayfa taşınmış olabilir."
+      },
+      "forbidden": {
+        "title": "Erişim reddedildi",
+        "description": "Bu kaynağa erişim izniniz yok. Bunun bir hata olduğunu düşünüyorsanız bir yöneticiyle iletişime geçin."
+      },
+      "unauthorized": {
+        "title": "Kimlik doğrulama gerekli",
+        "description": "Bu sayfaya erişmek için giriş yapmanız gerekiyor.",
+        "signIn": "Giriş yap"
+      },
+      "error": {
+        "title": "Bir hata oluştu",
+        "description": "Lütfen tekrar deneyin veya sorun devam ederse destekle iletişime geçin.",
+        "tryAgain": "Tekrar dene"
+      },
+      "loading": {
+        "ariaLabel": "Yükleniyor..."
+      }
+    },
     "dialog": {
       "close": "Kapat"
     },

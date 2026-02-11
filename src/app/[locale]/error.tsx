@@ -1,6 +1,6 @@
 "use client";
 
-import { ErrorPage } from "@/components/FallbackPages";
+import { FallbackPage } from "@/components/FallbackPages";
 import { useTranslations } from "next-intl";
 
 type ErrorProps = {
@@ -8,19 +8,22 @@ type ErrorProps = {
   reset: () => void;
 };
 
-export default function Page({ error, reset }: ErrorProps) {
-  const t = useTranslations("app./.error");
+export default function Page({ reset }: ErrorProps) {
+  const t = useTranslations("components.FallbackPages");
 
   return (
-    <ErrorPage
-      error={error}
+    <FallbackPage
       reset={reset}
-      contactSupport={t(`contactSupport`)}
-      description={t(`description`)}
-      homeButtonLabel={t(`homeButtonLabel`)}
-      needHelp={t(`needHelp`)}
-      title={t(`title`)}
-      tryAgainButtonLabel={t(`tryAgainButtonLabel`)}
+      variant="error"
+      messages={{
+        contactSupport: t("contactSupport"),
+        goBack: t("goBack"),
+        home: t("home"),
+        needHelp: t("needHelp"),
+        description: t("error.description"),
+        title: t("error.title"),
+        tryAgain: t("error.tryAgain"),
+      }}
     />
   );
 }

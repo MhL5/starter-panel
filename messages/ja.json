@@ -5,25 +5,6 @@
         "title": "パネルスターター",
         "description": "パネルスターターテンプレート"
       },
-      "loading": {
-        "ariaLabel": "読み込み中..."
-      },
-      "not-found": {
-        "title": "ここには何もありません",
-        "description": "お探しのページは存在しません。URLの入力ミスか、ページが移動した可能性があります。不具合と思われる場合はサポートまでお問い合わせください。",
-        "homeButtonLabel": "ホーム",
-        "contactSupport": "サポートに連絡",
-        "goBackButtonLabel": "戻る",
-        "needHelp": "ヘルプ"
-      },
-      "error": {
-        "title": "問題が発生しました...",
-        "description": "予期しないエラーが発生しました。もう一度お試しいただくか、問題が続く場合はサポートまでご連絡ください。",
-        "homeButtonLabel": "ホーム",
-        "contactSupport": "サポートに連絡",
-        "needHelp": "ヘルプ",
-        "tryAgainButtonLabel": "再試行"
-      },
       "components": {
         "NavUser": {
           "logoutLabel": "ログアウト"
@@ -51,14 +32,42 @@
           "emailPlaceholder": "m@example.com",
           "loginButton": "ログイン",
           "or": "または",
-          "loginWithGoogle": "Googleでログイン",
-          "loginWithEmail": "メールでログイン",
+          "loginWithGoogle": "Google",
+          "loginWithEmail": "メール",
           "footer": "続行すると、<terms>利用規約</terms>と<privacy>プライバシーポリシー</privacy>に同意したものとみなされます。"
         }
       }
     }
   },
   "components": {
+    "FallbackPages": {
+      "home": "ホーム",
+      "goBack": "戻る",
+      "needHelp": "ヘルプが必要ですか？",
+      "contactSupport": "サポートに連絡",
+      "actionsNavAriaLabel": "アクション",
+      "notFound": {
+        "title": "ここには何もありません",
+        "description": "お探しのページは存在しません。URLの入力ミスか、ページが移動した可能性があります。"
+      },
+      "forbidden": {
+        "title": "アクセス拒否",
+        "description": "このリソースにアクセスする権限がありません。不具合と思われる場合は管理者にお問い合わせください。"
+      },
+      "unauthorized": {
+        "title": "認証が必要です",
+        "description": "このページにアクセスするにはログインが必要です。",
+        "signIn": "ログイン"
+      },
+      "error": {
+        "title": "エラーが発生しました",
+        "description": "もう一度お試しいただくか、問題が続く場合はサポートまでご連絡ください。",
+        "tryAgain": "再試行"
+      },
+      "loading": {
+        "ariaLabel": "読み込み中..."
+      }
+    },
     "dialog": {
       "close": "閉じる"
     },
