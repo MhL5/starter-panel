@@ -28,7 +28,7 @@ type NavUserProps = {
 
 export default function NavUser({ user }: NavUserProps) {
   const { isMobile } = useSidebar();
-  const t = useTranslations("app.admin.NavUser");
+  const t = useTranslations("app./.components.NavUser");
 
   return (
     <SidebarMenu>

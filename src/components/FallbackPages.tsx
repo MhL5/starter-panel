@@ -51,7 +51,7 @@ function FallbackPages({
       <div className="max-w-md space-y-7 text-center">
         <header>
           <div
-            className={`${props.variant === "not-found" ? "text-yellow-600 dark:text-yellow-400" : "text-destructive"} mx-auto mb-5 font-mono text-9xl`}
+            className={`${props.variant === "not-found" ? "from-amber-500 via-yellow-600 to-orange-500 dark:from-amber-600 dark:via-yellow-500 dark:to-orange-500" : "from-red-600 via-rose-700 to-pink-500 dark:from-red-600 dark:via-rose-500 dark:to-pink-500"} bg-linear-to-br bg-clip-text font-mono text-[10rem] leading-none font-bold tracking-tighter text-transparent`}
           >
             {props.variant === "not-found" ? 404 : 500}
           </div>

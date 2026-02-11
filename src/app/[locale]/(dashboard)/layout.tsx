@@ -7,7 +7,7 @@ import {
 import LocaleSwitcher from "@/features/i18n/components/LocaleSwitcher";
 import { validateAndSetLocale } from "@/features/i18n/utils/validateLocale";
 
-import { AdminSidebar } from "./_components/AdminSidebar/AdminSidebar";
+import { DashboardSidebar } from "./_components/dashboard-sidebar/DashboardSidebar";
 
 export default async function Layout({
   children,
@@ -18,12 +18,12 @@ export default async function Layout({
 
   return (
     <SidebarProvider>
-      <AdminSidebar />
+      <DashboardSidebar />
 
       <SidebarInset className="overflow-clip">
         <header className="sticky top-0 z-10 flex h-16 shrink-0 items-center gap-2 bg-background/50 backdrop-blur-2xl">
           <div className="flex items-center gap-2 px-4">
-            <SidebarTrigger className="-ml-1" />
+            <SidebarTrigger className="-me-1" />
             <ThemeToggle />
             <LocaleSwitcher />
           </div>

@@ -15,7 +15,7 @@ import { NavSecondary } from "./components/NavSecondary";
 import NavUser from "./components/NavUser";
 import SidebarMenuLogoButton from "./components/SidebarMenuLogoButton";
 
-export async function AdminSidebar({
+export async function DashboardSidebar({
   ...props
 }: ComponentProps<typeof Sidebar>) {
   const locale = await getLocale();
@@ -41,13 +41,13 @@ export async function AdminSidebar({
       </SidebarContent>
 
       <SidebarFooter>
-        <AdminSidebarUser />
+        <UserDropdown />
       </SidebarFooter>
     </Sidebar>
   );
 }
 
-async function AdminSidebarUser() {
+async function UserDropdown() {
   return (
     <NavUser
       user={{

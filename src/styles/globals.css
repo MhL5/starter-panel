@@ -55,7 +55,6 @@
   --animate-circleSvgGrow: circleSvgGrow 1200ms;
   --animate-loadingFadeIn:
     loadingFadeIn 500ms 600ms forwards, scaleUpAndDown 1.1s ease infinite;
-
   @keyframes scaleUpAndDown {
     0% {
       transform: scale(1);
@@ -68,14 +67,20 @@
     }
   }
   @keyframes pingMd {
-    95%,
+    95% {
+      transform: scale(1.8);
+      opacity: 0;
+    }
     100% {
       transform: scale(1.8);
       opacity: 0;
     }
   }
   @keyframes pingSm {
-    95%,
+    95% {
+      transform: scale(1.5);
+      opacity: 0;
+    }
     100% {
       transform: scale(1.5);
       opacity: 0;
@@ -175,11 +180,11 @@
   body {
     @apply bg-background text-foreground;
   }
+}
 
-  ::selection {
-    color: var(--color-primary);
-    background: var(--color-primary-foreground);
-  }
+::selection {
+  color: var(--color-primary);
+  background: var(--color-primary-foreground);
 }
 
 .prose {

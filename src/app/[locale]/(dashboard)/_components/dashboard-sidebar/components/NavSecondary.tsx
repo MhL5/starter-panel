@@ -24,7 +24,7 @@ const links = [
 ] as const;
 
 export async function NavSecondary(props: ComponentProps<typeof SidebarGroup>) {
-  const t = await getTranslations("app.admin.NavSecondary");
+  const t = await getTranslations("app./.components.NavSecondary");
 
   return (
     <SidebarGroup {...props}>
@@ -33,7 +33,7 @@ export async function NavSecondary(props: ComponentProps<typeof SidebarGroup>) {
           {links.map(({ icon: Icon, titleTKey, url }) => (
             <SidebarMenuItem key={titleTKey + url}>
               <SidebarMenuButton asChild size="sm">
-                <a href={url}>
+                <a href={url} target="_blank">
                   <Icon />
                   <span>{t(titleTKey)}</span>
                 </a>

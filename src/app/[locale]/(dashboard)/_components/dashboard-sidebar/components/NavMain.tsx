@@ -35,7 +35,7 @@ const links = [
 ] as const;
 
 export function NavMain() {
-  const t = useTranslations("app.admin.NavMain");
+  const t = useTranslations("app./.components.NavMain");
 
   return (
     <SidebarGroup>

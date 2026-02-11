@@ -5,8 +5,8 @@ declare const messages: {
   "app": {
     "/": {
       "metadata": {
-        "title": "AnnualPlan.Ai - Turn Your Goals Into Measurable Plans",
-        "description": "Build a credible execution system in 60 seconds. One sentence to quarterly OKRs, weekly actions, and leading indicators."
+        "title": "Panel Starter",
+        "description": "Panel starter template"
       },
       "loading": {
         "ariaLabel": "loading..."
@@ -26,6 +26,23 @@ declare const messages: {
         "contactSupport": "Contact Support",
         "needHelp": "Need help",
         "tryAgainButtonLabel": "Try Again"
+      },
+      "components": {
+        "NavUser": {
+          "logoutLabel": "Log out"
+        },
+        "NavSecondary": {
+          "support": "support",
+          "feedback": "feedback"
+        },
+        "NavMain": {
+          "groupLabel": "Main",
+          "toggle": "toggle",
+          "links": {
+            "posts": "Posts",
+            "newPost": "new post"
+          }
+        }
       }
     },
     "/login": {
