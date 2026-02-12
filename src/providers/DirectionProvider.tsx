@@ -3,7 +3,7 @@ import { getDirection } from "@/features/i18n/utils/getDirection";
 import { useLocale } from "next-intl";
 import type { PropsWithChildren } from "react";
 
-export default function DirectionProvider({ children }: PropsWithChildren) {
+export function DirectionProvider({ children }: PropsWithChildren) {
   const locale = useLocale();
   return (
     <DirectionProviderShadcn dir={getDirection(locale)}>

@@ -12,5 +12,9 @@ export const TanstackFormDevtoolDynamic = dynamic(
 );
 
 export default function TanstackDevtool() {
-  return <TanStackDevtools plugins={[formDevtoolsPlugin()]} />;
+  return (
+    <>
+      <TanStackDevtools plugins={[formDevtoolsPlugin()]} />
+    </>
+  );
 }
